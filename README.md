@@ -29,6 +29,6 @@ Instructions:
 * For the first time, install linters with `./scripts/install_linters.sh `
 * `scripts/lint.sh ./ -i` -- automatically format all code.
 
+
 ## Releases.
 CI automatically uploads a zip-archive to Artifactory. This .zip archive could be imported into another bazel project. The .zip file naming and content are matching a .zip file that could be created via GitHub releases.
-
